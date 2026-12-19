@@ -1,0 +1,32 @@
+
+{
+    "What is Python?": "Python is a high-level programming language used for web development, automation, artificial intelligence and data science.",
+
+    "What is Artificial Intelligence?": "Artificial Intelligence is a technology that enables machines to perform tasks that normally require human intelligence.",
+
+    "What is Machine Learning?": "Machine Learning is a branch of AI that allows computers to learn from data and make predictions.",
+
+    "What is HTML?": "HTML stands for HyperText Markup Language. It is used to create the structure of web pages.",
+
+    "What is CSS?": "CSS stands for Cascading Style Sheets. It is used to style and design web pages.",
+
+    "What is Java?": "Java is a high-level, object-oriented programming language used to develop applications.",
+
+    "What is DSA?": "DSA stands for Data Structures and Algorithms. It helps organize data and solve problems efficiently.",
+
+    "What is NLP?": "NLP stands for Natural Language Processing. It helps computers understand and process human language.",
+
+    "What is a chatbot?": "A chatbot is a software application that communicates with users through text or voice.",
+
+    "What is Streamlit?": "Streamlit is a Python framework used to create interactive web applications.",
+
+    "What is programming?": "Programming is the process of writing instructions that tell a computer how to perform tasks.",
+
+    "What is an algorithm?": "An algorithm is a step-by-step procedure used to solve a particular problem.",
+
+    "What is a database?": "A database is an organized collection of information that can be stored, managed and accessed easily.",
+
+    "What is Python used for?": "Python is used for web development, automation, data analysis, artificial intelligence and machine learning.",
+
+    "What is software?": "Software is a collection of programs and instructions that tell a computer how to perform tasks."
+}
